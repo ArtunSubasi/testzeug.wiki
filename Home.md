@@ -1,1 +1,27 @@
-Welcome to the testzeug wiki!
+# What is the Testzeug Project?
+The Testzeug Project aims to make test data easier to write, read and maintain. If the author finds the time and motivation, it will consist of:
+* The Testzeug Language: a domain specific language (DSL) which aims to allow the definition of cross-platform test data in YAML (Testzeug data). 
+* The Testzeug Libraries: Libraries for different programming languages to use Testzeug data. The first one could be for Java. Who knows?
+* The Testzeug Server: a web-application to serve Testzeug data to clients (automated test runners).
+
+# The Testzeug Language
+The details of the Testzeug language is yet unknown to the mankind. The Testzeug Language can be used to define a Testzeug data set which is just a collection of Testzeug data.
+
+## Example of a Testzeug data set containing two testzeug data.
+```
+- id: Martin L.
+  description: An adult test person
+  type: Person
+  data: 
+    name: Martin L.
+    age: 25
+    
+- id: Kiddy
+  description: A test person who is a minor
+  type: Person
+  data: 
+    name: Kid A.
+    age: 17
+```
+
+## 
