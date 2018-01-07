@@ -52,3 +52,22 @@ Test data entries can be referenced by the keyword $ref in order to define tree 
     name: Lisa Simpson
     father: $ref Homer
 ```
+
+# Placeholders
+Attributes in the Testzeug data entries can contain placeholders in order to represent values which are not known during the definition of the test data (e.g. current date or random texts). The list of the placeholders will be developed over time upon requests.
+
+## Examples for the usage of placeholders
+
+```
+- id: Open Account Length Constraints
+  description: For the validation of the length constraints of the screen "Open Account"
+  data: 
+    accountName: $randomText 256
+    password: $randomText 129
+
+- id: Fresh Account 
+  description: An account which was opened today
+  data:
+    accountName: FreshAccount
+    creationDate: $currentDate
+```
