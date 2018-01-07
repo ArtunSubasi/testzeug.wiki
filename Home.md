@@ -62,7 +62,7 @@ Attributes in the Testzeug data entries can contain placeholders in order to rep
 - id: Open Account Length Constraints
   description: For the validation of the length constraints of the screen "Open Account"
   data: 
-    accountName: $randomText 256
+    accountName: $randomText 101
     password: $randomText 129
 
 - id: Fresh Account 
