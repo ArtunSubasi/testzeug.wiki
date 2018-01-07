@@ -5,20 +5,25 @@ The Testzeug Project aims to make test data easier to write, read and maintain. 
 * The Testzeug Server: a web-application to serve Testzeug data to clients (automated test runners).
 
 # The Testzeug Language
-The details of the Testzeug language is yet unknown to the mankind. The Testzeug Language can be used to define a Testzeug data set which is just a collection of Testzeug data.
+The details of the Testzeug language is yet unknown to the mankind. The Testzeug Language can be used to define a Testzeug data set which is just a collection of Testzeug data entries. Each Testzeug data entry consists of the following attributes:
 
-## Example of a Testzeug data set containing two testzeug data.
+* id (mandatory): A unique id to allow referencing by other entries, test managers or automated test cases.
+* description (optional): A description to define the purpose or special properties of the entry.
+* type (optional): This type can be used by automated test cases to interpret the entry. The semantics is of the type is not strictly defined. This could be conrete Java class, the name of a GUI screen or something abstract.
+* tags (optional): Tags (aka labels) for searching, grouping or filtering purposes.
+* data (mandatory): The actual test data.
+
+## Example of a Testzeug data set containing two testzeug data entries
 ```
-- id: Martin L.
-  description: An adult test person
-  type: Person
+- id: Martin
   data: 
-    name: Martin L.
+    name: Martin L. Gore
     age: 25
     
 - id: Kiddy
   description: A test person who is a minor
   type: Person
+  tags: young
   data: 
     name: Kid A.
     age: 17
