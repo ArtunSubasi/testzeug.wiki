@@ -98,6 +98,7 @@ Testzeug data entries can be used as templates which can be concretized by other
     gender: male
     
 - id: Homers Daughter
+  template: Simpson
   data: 
     gender: female
     father: $ref Homer
