@@ -60,7 +60,10 @@ Attributes in the Testzeug data entries can contain placeholders in order to rep
 
 ```
 - id: Open Account Length Constraints
-  description: For the validation of the length constraints of the screen "Open Account"
+  description: >
+    Invalid formular data for the validation of the length constraints.
+    On this example the accountName can have maximal 100 characters.
+    The password can have maximal 128 characters.
   data: 
     accountName: $randomText 101
     password: $randomText 129
