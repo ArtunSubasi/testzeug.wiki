@@ -13,7 +13,7 @@ The details of the Testzeug language is yet unknown to the mankind. The Testzeug
 * tags (optional): Tags (aka labels) for searching, grouping or filtering purposes.
 * data (mandatory): The actual test data.
 
-## Example of a Testzeug data set containing two testzeug data entries
+## Example of a Testzeug data set containing two data entries
 ```
 - id: Martin
   data: 
@@ -29,4 +29,26 @@ The details of the Testzeug language is yet unknown to the mankind. The Testzeug
     age: 17
 ```
 
-## 
+# Referencing test data entries
+Test data entries can be referenced by the keyword $ref in order to define tree or graph structures.
+
+## Example of a Testzeug data graph using references
+
+```
+- id: Homer
+  data: 
+    name: Homer Simpson
+    children:
+      - $ref Bart
+      - $ref Lisa
+    
+- id: Bart
+  data: 
+    name: Bart Simpson
+    father: $ref Homer
+
+- id: Lisa
+  data: 
+    name: Lisa Simpson
+    father: $ref Homer
+```
