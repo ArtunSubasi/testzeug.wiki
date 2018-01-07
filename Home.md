@@ -59,6 +59,18 @@ Attributes in the Testzeug data entries can contain placeholders in order to rep
 ## Examples for the usage of placeholders
 
 ```
+- id: Fresh Account First Example
+  description: An account which was opened today
+  data:
+    accountName: FreshAccount
+    creationDate: $currentDate
+
+- id: Fresh Account Second Example
+  description: Placeholders can have parameters. E.g. date formatting
+  data:
+    accountName: FreshAccount
+    creationDate: $currentDate yyyy-MM-dd
+
 - id: Open Account Length Constraints
   description: >
     Invalid formular data for the validation of the length constraints.
@@ -67,10 +79,4 @@ Attributes in the Testzeug data entries can contain placeholders in order to rep
   data: 
     accountName: $randomText 101
     password: $randomText 129
-
-- id: Fresh Account 
-  description: An account which was opened today
-  data:
-    accountName: FreshAccount
-    creationDate: $currentDate
 ```
