@@ -7,14 +7,14 @@ The Testzeug Project aims to make test data easier to write, read and maintain. 
 # The Testzeug Language
 The details of the Testzeug language is yet unknown to the mankind. The Testzeug Language can be used to define a Testzeug data set which is just a collection of Testzeug data entries. Each Testzeug data entry consists of the following attributes:
 
-* id (mandatory): A unique id to allow referencing by other entries, test managers or automated test cases.
-* description (optional): A description to define the purpose or special properties of the entry.
+* id (mandatory): A unique id to allow referencing by other entries, test managers or automated test cases
+* description (optional): A description to define the purpose or special properties of the entry
 * type (optional): This type can be used by automated test cases to interpret the entry. The semantics is of the type is not strictly defined. This could be conrete Java class, the name of a GUI screen or something abstract.
-* tags (optional): Tags (aka labels) for searching, grouping or filtering purposes.
-* data (mandatory): The actual test data.
+* tags (optional): Tags (aka labels) for searching, grouping or filtering purposes
+* data (optional): The actual test data
 
 ## Example of a Testzeug data set containing two data entries
-```
+```yaml
 - id: Martin
   data: 
     name: Martin L. Gore
@@ -34,7 +34,7 @@ Test data entries can be referenced by the keyword $ref in order to define tree 
 
 ## Example of a Testzeug data graph using references
 
-```
+```yaml
 - id: Homer
   data: 
     name: Homer Simpson
@@ -58,7 +58,7 @@ Attributes in the Testzeug data entries can contain placeholders in order to rep
 
 ## Examples for the usage of placeholders
 
-```
+```yaml
 - id: Fresh Account First Example
   description: An account which was opened today
   data:
@@ -79,4 +79,36 @@ Attributes in the Testzeug data entries can contain placeholders in order to rep
   data: 
     accountName: $randomText 101
     password: $randomText 129
+```
+
+# Templates
+Testzeug data entries can be used as templates which can be concretized by other entries in order to reduce redundancy. In other words, test data entries can inherit attributes from other Testzeug data entries.
+
+## Examples for the usage of Templates
+
+```yaml
+- id: Simpson
+  data: 
+    surname: Simpson
+
+- id: Homer
+  template: Simpson
+  data: 
+    name: Homer
+    gender: male
+    
+- id: Homers Daughter
+  data: 
+    gender: female
+    father: $ref Homer
+
+- id: Lisa
+  template: Homers Daughter
+  data: 
+    name: Lisa
+
+- id: Maggie
+  template: Homers Daughter
+  data: 
+    name: Maggie
 ```
