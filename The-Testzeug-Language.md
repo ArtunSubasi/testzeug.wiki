@@ -1,4 +1,3 @@
-# The Testzeug Language
 The Testzeug Language is a DSL based on YAML. It can be used to define a Testzeug context which contains a collection of Testzeug beans. Each Testzeug bean consists of the following attributes:
 
 * id (mandatory): A unique id to allow referencing by other Testzeug beans, test managers or automated test cases
