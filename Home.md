@@ -1,16 +1,15 @@
-# What is the Testzeug Project?
+# Table of Contents  
+[The Testzeug Project](#the-testzeug-project)  
+[The Testzeug Language](#the-testzeug-language)  
+[Referencing Testzeug beans](#referencing-testzeug-beans)  
+[Placeholders](#placeholders)  
+[Templates](#templates)
+
+# The Testzeug Project
 The Testzeug Project aims to make test data easier to write, read and maintain. If the author finds the time and motivation, it will consist of:
 * The Testzeug Language: a domain specific language (DSL) which aims to allow the definition of cross-platform test data in YAML (Testzeug data). 
 * The Testzeug Libraries: Libraries for different programming languages to use Testzeug data. The first one could be for Java. Who knows?
 * The Testzeug Server: a web-application to serve Testzeug data to clients (automated test runners).
-
-## Table of Contents  
-[The Testzeug Language](#the-testzeug-language)  
-[Referencing Testzeug beans](#referencing-testzeug-beans)  
-[Placeholders](#placeholders)  
-[The Testzeug Language](#the-testzeug-language)  
-[Templates](#templates
-
 
 # The Testzeug Language
 The details of the Testzeug language is yet unknown to the mankind. The Testzeug Language can be used to define a Testzeug data set which is just a collection of Testzeug data entries. Each Testzeug data entry consists of the following attributes:
