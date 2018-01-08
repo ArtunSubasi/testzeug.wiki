@@ -12,15 +12,15 @@ The Testzeug Project aims to make test data easier to write, read and maintain. 
 * The Testzeug Server: a web-application to serve Testzeug data to clients (automated test runners).
 
 # The Testzeug Language
-The details of the Testzeug language is yet unknown to the mankind. The Testzeug Language can be used to define a Testzeug data set which is just a collection of Testzeug data entries. Each Testzeug data entry consists of the following attributes:
+The Testzeug Language is a DSL based on YAML. It can be used to define a Testzeug context which contains a collection of Testzeug beans. Each Testzeug bean consists of the following attributes:
 
-* id (mandatory): A unique id to allow referencing by other entries, test managers or automated test cases
-* description (optional): A description to define the purpose or special properties of the entry
-* type (optional): This type can be used by automated test cases to interpret the entry. The semantics is of the type is not strictly defined. This could be conrete Java class, the name of a GUI screen or something abstract.
+* id (mandatory): A unique id to allow referencing by other Testzeug beans, test managers or automated test cases
+* description (optional): A description to define the purpose or special properties of this Testzeug bean
+* type (optional): This type can be used by automated test cases to interpret the Testzeug bean. The semantics is of the type is not strictly defined. This could be concrete Java class, the name of a GUI screen or something abstract.
 * tags (optional): Tags (aka labels) for searching, grouping or filtering purposes
 * data (optional): The actual test data
 
-## Example of a Testzeug data set containing two data entries
+## Example of a Testzeug context containing two Testzeug beans
 ```yaml
 - id: Martin
   data: 
@@ -37,9 +37,9 @@ The details of the Testzeug language is yet unknown to the mankind. The Testzeug
 ```
 
 # Referencing Testzeug beans
-Test data entries can be referenced by the keyword $ref in order to define tree or graph structures.
+Testzeug beans can be referenced by the keyword $ref in order to define tree or graph structures.
 
-## Example of a Testzeug data graph using references
+## Examples of Testzeug beans with references
 
 ```yaml
 - id: Homer
@@ -61,7 +61,7 @@ Test data entries can be referenced by the keyword $ref in order to define tree 
 ```
 
 # Placeholders
-Attributes in the Testzeug data entries can contain placeholders in order to represent values which are not known during the definition of the test data (e.g. current date or random texts). The list of the placeholders will be developed over time upon requests.
+Data within the Testzeug beans can contain placeholders in order to represent values which are not known during the definition of the test data (e.g. current date or random texts). The list of the placeholders will be developed over time upon requests.
 
 ## Examples for the usage of placeholders
 
@@ -89,7 +89,7 @@ Attributes in the Testzeug data entries can contain placeholders in order to rep
 ```
 
 # Templates
-Testzeug data entries can be used as templates which can be concretized by other entries in order to reduce redundancy. In other words, test data entries can inherit attributes from other Testzeug data entries.
+Testzeug beans can be used as templates which can be concretized by other Testzeug beans in order to reduce redundancy. In other words, Testzeug beans can inherit their data from other Testzeug beans.
 
 ## Examples for the usage of Templates
 
