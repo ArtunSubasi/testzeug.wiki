@@ -4,6 +4,14 @@ The Testzeug Project aims to make test data easier to write, read and maintain. 
 * The Testzeug Libraries: Libraries for different programming languages to use Testzeug data. The first one could be for Java. Who knows?
 * The Testzeug Server: a web-application to serve Testzeug data to clients (automated test runners).
 
+## Table of Contents  
+[The Testzeug Language](#the-testzeug-language)  
+[Referencing Testzeug beans](#referencing-testzeug-beans)  
+[Placeholders](#placeholders)  
+[The Testzeug Language](#the-testzeug-language)  
+[Templates](#templates
+
+
 # The Testzeug Language
 The details of the Testzeug language is yet unknown to the mankind. The Testzeug Language can be used to define a Testzeug data set which is just a collection of Testzeug data entries. Each Testzeug data entry consists of the following attributes:
 
@@ -29,7 +37,7 @@ The details of the Testzeug language is yet unknown to the mankind. The Testzeug
     age: 17
 ```
 
-# Referencing test data entries
+# Referencing Testzeug beans
 Test data entries can be referenced by the keyword $ref in order to define tree or graph structures.
 
 ## Example of a Testzeug data graph using references
